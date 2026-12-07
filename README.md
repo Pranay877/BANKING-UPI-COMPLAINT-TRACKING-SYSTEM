@@ -8,7 +8,7 @@ A college project: customers register and track complaints about banking and UPI
 | | |
 |---|---|
 | **Live website** | https://bank-complaint-system-h09r.onrender.com/index.html |
-| **Android app (APK)** | [`releases/ComplaintPortal.apk`](releases (apk)/ComplaintPortal.apk) (or the **Releases** section of this repository) |
+| **Android app (APK)** | [`releases (apk)/ComplaintPortal.apk`](releases/ComplaintPortal.apk) (or the **Releases** section of this repository) |
 | **Source code** | this repository |
 
 > **If the website or app fails to load:** the free hosting sleeps when idle, so the first load can take up to a minute. Wait and retry.
